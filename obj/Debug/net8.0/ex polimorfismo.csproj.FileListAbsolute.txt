@@ -1,0 +1,14 @@
+C:\Users\452305624\ex polimorfismo\bin\Debug\net8.0\ex polimorfismo.exe
+C:\Users\452305624\ex polimorfismo\bin\Debug\net8.0\ex polimorfismo.deps.json
+C:\Users\452305624\ex polimorfismo\bin\Debug\net8.0\ex polimorfismo.runtimeconfig.json
+C:\Users\452305624\ex polimorfismo\bin\Debug\net8.0\ex polimorfismo.dll
+C:\Users\452305624\ex polimorfismo\bin\Debug\net8.0\ex polimorfismo.pdb
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.AssemblyInfoInputs.cache
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.AssemblyInfo.cs
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.csproj.CoreCompileInputs.cache
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.dll
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\refint\ex polimorfismo.dll
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.pdb
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ex polimorfismo.genruntimeconfig.cache
+C:\Users\452305624\ex polimorfismo\obj\Debug\net8.0\ref\ex polimorfismo.dll
